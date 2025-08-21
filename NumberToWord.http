@@ -1,0 +1,6 @@
+@NumberToWord_HostAddress = http://localhost:5079
+
+GET {{NumberToWord_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
